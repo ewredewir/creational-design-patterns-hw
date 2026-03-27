@@ -1,0 +1,4 @@
+services:
+  homework1:
+    build: .
+    container_name: design-patterns-demo
